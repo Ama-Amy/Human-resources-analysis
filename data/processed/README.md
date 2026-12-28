@@ -1,5 +1,4 @@
-# Processed Data
+# Processed data
 
-   Place your cleaned and transformed data here.
+The cleaned, employee-level export is kept private.
 
-   This is the data you actually analyzed.
