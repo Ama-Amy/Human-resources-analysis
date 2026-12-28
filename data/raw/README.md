@@ -1,5 +1,4 @@
-# Raw Data
+# Raw data
 
-   Place your original, unmodified source data here.
+The original file is kept outside this repository.
 
-   **Never edit files in this folder.** This is your source of truth.
