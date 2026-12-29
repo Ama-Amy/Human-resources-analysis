@@ -110,7 +110,7 @@ SQL queries (questions 1-4) and Python (questions 5-7)
 Power BI dashboard, charts and memo
 ```
 
-1. **Source:** An Excel workbook, one row per employee. It appears to match the Human Resources Data Set by Dr. Rich Huebner and Dr. Carla Patalano on Kaggle.
+1. **Source:** An Excel workbook, one row per employee. Human Resources Data Set by Dr. Rich Huebner and Dr. Carla Patalano, from [Kaggle](https://www.kaggle.com/datasets/rhuebner/human-resources-data-set). It is synthetic teaching data, shared under the [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) licence. The data file is not redistributed here.
 2. **Ingestion:** The employee sheet was saved as CSV and loaded with `LOAD DATA INFILE`, every column as text.
 3. **Cleaning:** Fixed swapped days and months in dates, removed extra spaces and made capital letters consistent.
 4. **Transformation:** Built `hr_employees` without names, dates of birth or postcodes, and the view `v_hr_report`.
