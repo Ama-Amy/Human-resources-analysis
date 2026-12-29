@@ -1,5 +1,3 @@
 # Scripts
 
-   Place reusable Python (.py), R (.R), or shell (.sh) scripts here.
-
-   Scripts are meant to be run repeatedly or reused across projects.
+This project has no separate scripts. Cleaning is done in SQL (`queries/`) and the Python analysis is in `notebooks/`.
