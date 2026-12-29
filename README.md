@@ -73,7 +73,6 @@
 
 ## 4. Repository Structure
 
-```
 project-root/
 │
 ├── data/
@@ -94,11 +93,8 @@ project-root/
 └── README.md
 ```
 
----
-
 ## 5. Data Workflow
 
-```
 HR workbook (311 rows, 36 columns)
       ↓
 CSV loaded as text into a MySQL staging table
@@ -174,8 +170,6 @@ erDiagram
         string performance_score
     }
 ```
-
----
 
 ## 8. Analysis & Metrics
 
