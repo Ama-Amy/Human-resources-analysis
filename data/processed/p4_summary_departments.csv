@@ -1,0 +1,6 @@
+department,employees,leavers,female,male,avg_absences,avg_days_late,termination_rate_pct
+Admin and Executive,10,2,7,3,8.8,0.0,20.0
+IT/IS,50,10,22,28,10.44,0.14,20.0
+Production,209,83,126,83,10.14,0.47,39.7
+Sales,31,5,15,16,11.55,0.65,16.1
+Software Engineering,11,4,6,5,8.73,0.36,36.4
