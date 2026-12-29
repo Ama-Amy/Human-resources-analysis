@@ -1,69 +1,16 @@
-# Data files - don't commit actual data to Git
+# Data and private files
 *.csv
 *.xlsx
 *.xls
-*.parquet
-*.json
-*.xml
-data/raw/*
-data/processed/*
-data/external/*
-!data/raw/README.md
-!data/processed/README.md
-!data/external/README.md
+*.pbix
+!docs/p4_HR_Analysis_Project_Brief.xlsx
+!data/processed/p4_summary_*.csv
+!data/processed/p4_q1_headcount.csv
+!data/processed/p4_q2a_leaving_reasons.csv
+!data/processed/p4_q3a_gender.csv
+!data/processed/p4_q4b_gender_pay.csv
 
-# Jupyter Notebook checkpoints
+# Python and editor files
 .ipynb_checkpoints/
-*/.ipynb_checkpoints/*
-
-# Python cache
 __pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-
-# Environment files
-.env
-.venv
-env/
-venv/
-ENV/
-env.bak/
-venv.bak/
-
-# IDEs
 .vscode/
-.idea/
-*.swp
-*.swo
-*~
-
-# OS files
-.DS_Store
-Thumbs.db
-
-# R
-.Rhistory
-.RData
-.Rproj.user
-
-# Temporary files
-*.log
-*.tmp
-*.bak
