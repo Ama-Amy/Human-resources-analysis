@@ -5,68 +5,81 @@
 # It exists for indexing, automation, and portfolio cataloging.
 # ============================================================
 
+# Machine-readable project metadata
+
 project:
-  name: "[Project Title]"
-  slug: "[project-title-lowercase-hyphenated]"   # Used for folder names, URLs
+  name: "HR Workforce Analysis"
+  slug: "hr-workforce-analysis"
   version: "1.0.0"
-  status: "completed"                             # Options: in-progress | completed | archived
-  last_updated: "YYYY-MM-DD"
+  status: "completed"
+  last_updated: "2026-12-29"
 
 author:
-  name: "[Your Full Name]"
-  role: "[Your Role or Title]"
-  github: "[github_username]"
-  linkedin: "[linkedin_profile_url]"
-  email: "[optional]"
+  name: "Chiamaka Vanessa Ijezie"
+  role: "Data Analyst"
+  github: "Ama-Amy"
+  linkedin: "https://www.linkedin.com/in/chiamaka-vanessa-ijezie-techieuj/"
+  email: "vanessaijezie@gmail.com"
 
 project_type:
-  primary: "[e.g., exploratory-analysis]"        # See taxonomy below
+  primary: "end-to-end"
   secondary:
-    - "[e.g., dashboard]"
-    - "[e.g., data-pipeline]"
+    - "sql-analysis"
+    - "data-cleaning"
+    - "dashboard"
 
-# PROJECT TYPE TAXONOMY (pick what applies):
-# exploratory-analysis | sql-analysis | dashboard | data-pipeline
-# predictive-model | data-cleaning | reporting | visualization
-# end-to-end | automation | other
-
-domain: "[e.g., finance / healthcare / marketing / operations / education / other]"
+domain: "human resources"
 
 tools:
   languages:
-    - "[e.g., Python 3.11]"
-    - "[e.g., SQL]"
+    - "SQL (MySQL)"
+    - "Python"
+    - "DAX"
   libraries:
-    - "[e.g., pandas 2.0]"
-    - "[e.g., matplotlib 3.7]"
+    - "pandas"
+    - "matplotlib"
+    - "openpyxl"
   platforms:
-    - "[e.g., GitHub]"
-    - "[e.g., Google Colab]"
+    - "GitHub"
+    - "VS Code"
+    - "MySQL Workbench"
   visualization:
-    - "[e.g., Power BI]"
-    - "[e.g., Tableau]"
-    - "[e.g., Plotly]"
+    - "Power BI"
+    - "Matplotlib"
 
 data:
   sources:
-    - name: "[Source name]"
-      type: "[csv / api / database / web-scrape / manual / public-dataset]"
-      access: "[public / private / simulated / anonymized]"
-  row_count_approx: "[e.g., 50000]"
+    - name: "Human Resources Data Set (Huebner and Patalano, to be confirmed)"
+      type: "public-dataset"
+      access: "public"
+  row_count_approx: 311
   date_range:
-    start: "YYYY-MM-DD"
-    end: "YYYY-MM-DD"
+    start: "2006-01-09"
+    end: "2018-11-10"
 
 outputs:
-  - type: "[notebook / dashboard / report / csv / script / slides]"
-    path: "[relative/path/to/output]"
-    description: "[One-line description]"
+  - type: "notebook"
+    path: "notebooks/p4_analysis.ipynb"
+    description: "Checks and analysis for questions 5 to 7"
+  - type: "dashboard"
+    path: "reports/p4_report.pdf"
+    description: "One-page Power BI dashboard"
+  - type: "report"
+    path: "docs/p4_memo.pdf"
+    description: "Findings and three recommendations"
+  - type: "script"
+    path: "queries/"
+    description: "SQL build, quality checks and questions 1 to 4"
+  - type: "csv"
+    path: "data/processed/"
+    description: "Group-total summaries only"
 
 dependencies:
-  file: "[requirements.txt / environment.yml / packages.R / none]"
-  notes: "[Any setup instructions or environment caveats]"
+  file: "none"
+  notes: "Needs MySQL 8.0, Python and Power BI Desktop. Data files are not included."
 
 tags:
-  - "[keyword-1]"
-  - "[keyword-2]"
-  - "[keyword-3]"
+  - "hr-analytics"
+  - "employee-attrition"
+  - "sql"
+  - "power-bi"
