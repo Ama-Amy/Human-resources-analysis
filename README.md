@@ -249,7 +249,7 @@ Sales averages 11.55 absences and 0.65 days late in the last 30, the highest of 
 - Recorded salaries are comparable within a role.
 
 ### Limitations
-- This appears to be a practice dataset, not a real company.
+- The data is synthetic teaching data, not a real company.
 - People hired in different years have had different amounts of time to leave.
 - The data does not say what period the absence figure covers.
 - Some groups are small, and none of these patterns shows cause.
@@ -261,7 +261,6 @@ Sales averages 11.55 absences and 0.65 days late in the last 30, the highest of 
 - [ ] Calculate turnover for each year, to replace the whole-period rate.
 - [ ] Compare retention by source among people hired in the same years.
 - [ ] Allow for length of service and performance in the pay comparison.
-- [ ] Confirm the dataset's source and licence.
       
 ---
 
